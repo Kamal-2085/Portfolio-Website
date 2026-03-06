@@ -9,7 +9,7 @@ import { SiExpress } from "react-icons/si";
 import { RiReactjsLine } from "react-icons/ri";
 import { RiNextjsLine } from "react-icons/ri";
 import { ReactTyped } from "react-typed";
-import pic from "../../public/image.png";
+const pic = "/image.png";
 const home = () => {
   return (
     <>
@@ -103,13 +103,17 @@ const home = () => {
           </div>
 
           <div className="md:w-1/2 md:ml-48 md:mt-20 order-1 mt-8">
-          <a href="https://www.geeksforgeeks.org/profile/rokcy1i79l2" target="_blank" rel="noopener noreferrer">
-            <img
-              src={pic}
-              alt="Profile"
-              className="rounded-full md:w-112.5 md:h-112.5 "
-            />
-          </a>
+            <a
+              href="https://www.geeksforgeeks.org/profile/rokcy1i79l2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src={pic}
+                alt="Profile"
+                className="rounded-full md:w-112.5 md:h-112.5 "
+              />
+            </a>
           </div>
         </div>
       </div>
